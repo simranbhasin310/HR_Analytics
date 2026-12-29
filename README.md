@@ -102,17 +102,26 @@ HR_Analytics/
 
 ---
 
+---
+
 ## 👩‍💻 Author
+
+<div align="center">
 
 **Simran Bhasin**
 
-Aspiring Data Analyst | SQL • Python • Power BI • Excel
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/simranbhasin310) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
 
-📧 Email: simranbhasin310@gmail.com  
-💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310  
-🐙 GitHub: https://github.com/simranbhasin310  
+</div>
 
 ---
 
-## ⭐ Project Goal
-Transform HR data into actionable insights that improve employee retention, workforce planning, and business decision-making.
+<div align="center">
+
+*Thank you for exploring this project!*
+
+⭐ If you found this project valuable, consider giving the repository a star.
+
+*Developed as part of my learning journey in Data Science & Analytics.*
+
+</div>
