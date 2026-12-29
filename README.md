@@ -18,9 +18,6 @@ This project focuses on analyzing employee data to understand workforce trends, 
 
 An interactive **Power BI dashboard** was developed to explore employee demographics, job satisfaction, departmental trends, and attrition patterns through meaningful visualizations and key performance indicators.
 
----
----
-
 ## 🎯 Objectives
 - Analyze employee attrition trends
 - Monitor workforce demographics
