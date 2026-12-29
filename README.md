@@ -1,8 +1,24 @@
+<div align="center">
+
 # 📊 HR Analytics Dashboard
 
-## 📌 Project Overview
-The HR Analytics Dashboard is an interactive Power BI project designed to analyze employee attrition, workforce demographics, job satisfaction, and key HR metrics. The dashboard helps HR teams and business leaders identify patterns affecting employee retention and make data-driven workforce decisions.
+### Turning Workforce Data into Actionable HR Insights
 
+**Data Analytics Project | Power BI Dashboard**
+
+[![Power BI](https://img.shields.io/badge/Tool-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/) [![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![HR Analytics](https://img.shields.io/badge/Domain-HR%20Analytics-blue?style=for-the-badge)]() [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)]()
+
+</div>
+
+---
+
+## 📌 Project Overview
+
+This project focuses on analyzing employee data to understand workforce trends, identify key factors contributing to employee attrition, and uncover insights that can support better HR decision-making.
+
+An interactive **Power BI dashboard** was developed to explore employee demographics, job satisfaction, departmental trends, and attrition patterns through meaningful visualizations and key performance indicators.
+
+---
 ---
 
 ## 🎯 Objectives
