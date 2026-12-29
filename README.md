@@ -112,9 +112,6 @@ HR_Analytics/
 ├── HR Data.xlsx - HR data.csv
 └── hr_dashboard.png
 ```
-
----
-
 ---
 
 ## 👩‍💻 Author
