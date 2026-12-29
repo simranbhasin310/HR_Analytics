@@ -80,7 +80,7 @@ An interactive **Power BI dashboard** was developed to explore employee demograp
 
 ### HR Analytics Dashboard
 
-![HR Analytics Dashboard](hr_dashboard.png)
+![HR Analytics Dashboard](HR_Analytics.png)
 
 ---
 
